@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 5 | Computational Lab Assistant</title>
+   <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="bg-dark-tech"></div>
+
+    <main class="container">
+        
+        <header class="hero-split reveal">
+            <div class="hero-text">
+                <h2>Computational Laboratory Assistant</h2>
+                <p>Mendukung proses pembelajaran berbasis teknologi dan membantu mahasiswa menyelesaikan permasalahan komputasi.</p>
+            </div>
+            <div class="hero-image-wrapper">
+                <img src="image/gambar14.jpg" alt="Computational Lab Assistant" class="img-hero">
+            </div>
+        </header>
+
+        <section class="glass-card reveal">
+            <h3>Overview</h3>
+            <p>Sebagai Asisten Laboratorium Komputasi, saya berperan dalam mendukung proses pembelajaran berbasis teknologi dengan mendampingi mahasiswa selama kegiatan praktikum. Tanggung jawab saya tidak hanya membantu penggunaan perangkat lunak dan menjelaskan materi praktikum, tetapi juga membantu peserta memahami konsep yang dipelajari serta menemukan solusi terhadap berbagai permasalahan yang muncul selama proses pembelajaran. Pengalaman ini memperkuat kemampuan komunikasi, kolaborasi, dan pemecahan masalah dalam lingkungan akademik yang dinamis.</p>
+        </section>
+
+        <div class="grid-2-cols">
+            <div class="glass-card reveal">
+                <h3>My Role</h3>
+                <p>Saya bertugas mendampingi mahasiswa dalam pelaksanaan praktikum komputasi, memberikan arahan terkait penggunaan perangkat lunak, membantu menjawab pertanyaan peserta, serta mendukung kelancaran kegiatan laboratorium. Selain itu, saya juga berkontribusi dalam membantu proses evaluasi dan memastikan peserta dapat mengikuti praktikum dengan baik sesuai tujuan pembelajaran yang ditetapkan.</p>
+                
+                <h3 class="mt-30">Impact</h3>
+                <p>Melalui pengalaman ini, saya belajar bagaimana menyampaikan informasi teknis kepada berbagai individu dengan tingkat pemahaman yang berbeda. Saya juga mengembangkan kemampuan untuk berpikir cepat dalam menyelesaikan masalah, bekerja sama dengan tim pengajar, serta menciptakan lingkungan belajar yang mendukung bagi peserta praktikum.</p>
+            </div>
+
+            <div class="glass-card reveal" style="transition-delay: 0.2s;">
+                <h3>Key Responsibilities</h3>
+                <ul class="tech-list">
+                    <li>Membimbing mahasiswa selama kegiatan praktikum.</li>
+                    <li>Menjelaskan penggunaan perangkat lunak dan <em>tools</em> yang digunakan.</li>
+                    <li>Membantu menyelesaikan permasalahan teknis yang muncul selama praktikum.</li>
+                    <li>Menjawab pertanyaan dan memberikan arahan kepada peserta.</li>
+                    <li>Mendukung proses evaluasi dan pelaksanaan kegiatan laboratorium.</li>
+                    <li>Memastikan kegiatan praktikum berjalan dengan lancar dan efektif.</li>
+                </ul>
+            </div>
+        </div>
+
+        <section class="glass-card reveal text-center mt-40">
+            <h3 class="mb-20">What I Learned</h3>
+            <div class="tags-container">
+                <span class="tech-tag">Technical communication</span>
+                <span class="tech-tag">Teaching and mentoring</span>
+                <span class="tech-tag">Problem solving</span>
+                <span class="tech-tag">Team collaboration</span>
+                <span class="tech-tag">Leadership</span>
+                <span class="tech-tag">Adaptability</span>
+                <span class="tech-tag">Time management</span>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const reveals = document.querySelectorAll('.reveal');
+            const revealOnScroll = () => {
+                const windowHeight = window.innerHeight;
+                const elementVisible = 100;
+                reveals.forEach((reveal) => {
+                    const elementTop = reveal.getBoundingClientRect().top;
+                    if (elementTop < windowHeight - elementVisible) {
+                        reveal.classList.add('active');
+                    }
+                });
+            };
+            revealOnScroll(); 
+            window.addEventListener('scroll', revealOnScroll);
+        });
+    </script>
+</body>
+</html>
